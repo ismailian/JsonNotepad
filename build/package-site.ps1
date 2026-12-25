@@ -25,7 +25,7 @@ $MaxBytes = 25MB
 $version = Get-ProductVersion
 $siteDownloads = Join-Path $RepoRoot 'site\downloads'
 if (-not (Test-Path (Join-Path $RepoRoot 'site\index.html'))) {
-    throw "site/index.html not found. The website sources live in site/; restore them before packaging."
+    throw "site/index.html not found. The website sources live in site/ (gitignored); restore them before packaging."
 }
 
 $setup = Join-Path $ArtifactsDir "JsonNotepad_${version}_x64_fd_setup.exe"

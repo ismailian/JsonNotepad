@@ -184,7 +184,7 @@ directive in `JsonNotepad.iss`.
 
 ## GitHub Releases and the website
 
-The website (Cloudflare Pages, `site/`; `site/downloads` is not in the repository) and GitHub Releases share one set of downloads. Cloudflare Pages accepts files up to 25 MiB, so the large standalone installer is served from GitHub only:
+The website (Cloudflare Pages, `site/`, not in the repository) and GitHub Releases share one set of downloads. Cloudflare Pages accepts files up to 25 MiB, so the large standalone installer is served from GitHub only:
 
 | Asset (stable name) | Size | Hosted on |
 |---|---|---|
