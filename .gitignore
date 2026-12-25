@@ -26,5 +26,5 @@ Desktop.ini
 ## Test output
 TestResults/
 
-## Website (Cloudflare Pages) - kept out of the repository on purpose; see build/package-site.ps1
-site/
+## Website downloads (binaries) - filled in by build/package-site.ps1
+site/downloads/
