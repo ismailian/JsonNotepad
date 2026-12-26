@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JsonNotepad: a tree editor for JSON files on Windows</title>
+  <meta name="description" content="JsonNotepad opens JSON files as a tree of names and values. Edit in place, move nodes, validate against a JSON Schema, and handle files of hundreds of megabytes. Free and open source for Windows.">
+  <link rel="canonical" href="https://jsonnotepad.pages.dev/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="JsonNotepad: a tree editor for JSON files on Windows">
+  <meta property="og:description" content="JsonNotepad opens JSON files as a tree of names and values. Edit in place, move nodes, validate against a JSON Schema, and handle files of hundreds of megabytes. Free and open source for Windows.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jsonnotepad.pages.dev/">
+  <meta property="og:image" content="https://jsonnotepad.pages.dev/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/icon-32.png" type="image/png">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="/"><img src="/assets/logo.png" alt="" width="36" height="36">JsonNotepad</a>
+    <nav aria-label="Site">
+      <a href="#features">Features</a>
+      <a href="#shortcuts">Shortcuts</a>
+      <a href="#download">Download</a>
+      <a href="https://github.com/ismailian/JsonNotepad">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <h1>Edit JSON as a tree, not as text</h1>
+      <div class="intro">
+        <p>JsonNotepad is a free Windows app that shows every file as names and values instead of brackets and commas. Edit them in place and save the file back in the format it came in.</p>
+        <div class="cta">
+          <a class="btn" href="/downloads/JsonNotepad-setup.exe" download><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M2.5 13.5h11"/></svg>Download for Windows</a>
+          <a href="#download">Other versions</a>
+        </div>
+      </div>
+      <div class="stage">
+        <svg class="brace l" viewBox="0 0 100 600" aria-hidden="true" preserveAspectRatio="none"><path d="M96 14H78Q50 14 50 60V240Q50 300 8 300Q50 300 50 360V540Q50 586 78 586H96" fill="none" stroke="currentColor" stroke-width="26" vector-effect="non-scaling-stroke"/></svg>
+          <div class="app" role="group" aria-label="Interactive miniature of JsonNotepad with bookstore.json open">
+            <div class="app-title" aria-hidden="true"><img src="/assets/icon-32.png" alt="" width="18" height="18">bookstore.json - JsonNotepad<span class="app-ctl"><i></i><i></i><i></i></span></div>
+            <div class="app-menu" aria-hidden="true"><span>File</span><span>Edit</span><span>View</span><span>Insert</span><span>Tools</span><span>Help</span></div>
+            <fieldset class="app-tabs">
+              <legend class="sr">View</legend>
+              <input type="radio" name="view" id="view-tree" checked><label for="view-tree">Tree View</label>
+              <input type="radio" name="view" id="view-text"><label for="view-text">Text View</label>
+            </fieldset>
+            <div class="app-body">
+              <div class="app-tree">
+                  <details class="n i0" open><summary><div class="n-row"><input type="radio" name="node" id="n-root"><label class="n-key idx" for="n-root"><span class="badge b-obj" aria-hidden="true">{}</span><span class="n-name">(root)</span></label><label class="n-val v-obj" for="n-root">{2}</label><span class="n-path" aria-hidden="true"><span>$</span><span>Object · 2 members</span></span></div></summary>
+                    <div class="n i1"><div class="n-row"><input type="radio" name="node" id="n-schema"><label class="n-key" for="n-schema"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">$schema</span></label><label class="n-val v-str" for="n-schema">bookstore.schema.json</label><span class="n-path" aria-hidden="true"><span>$.$schema</span><span>String · 21 chars</span></span></div></div>
+                    <details class="n i1" open><summary><div class="n-row"><input type="radio" name="node" id="n-store"><label class="n-key" for="n-store"><span class="badge b-obj" aria-hidden="true">{}</span><span class="n-name">store</span></label><label class="n-val v-obj" for="n-store">{8}</label><span class="n-path" aria-hidden="true"><span>$.store</span><span>Object · 8 members</span></span></div></summary>
+                      <div class="n i2"><div class="n-row"><input type="radio" name="node" id="n-store-name" checked><label class="n-key" for="n-store-name"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">name</span></label><label class="n-val v-str" for="n-store-name">Corner Books</label><span class="n-path" aria-hidden="true"><span>$.store.name</span><span>String · 12 chars</span></span></div></div>
+                      <div class="n i2"><div class="n-row"><input type="radio" name="node" id="n-store-open"><label class="n-key" for="n-store-open"><span class="badge b-bool" aria-hidden="true">b</span><span class="n-name">open</span></label><label class="n-val v-bool" for="n-store-open">true</label><span class="n-path" aria-hidden="true"><span>$.store.open</span><span>Boolean</span></span></div></div>
+                      <div class="n i2"><div class="n-row"><input type="radio" name="node" id="n-store-rating"><label class="n-key" for="n-store-rating"><span class="badge b-num" aria-hidden="true">#</span><span class="n-name">rating</span></label><label class="n-val v-num" for="n-store-rating">4.7</label><span class="n-path" aria-hidden="true"><span>$.store.rating</span><span>Number</span></span></div></div>
+                      <div class="n i2"><div class="n-row"><input type="radio" name="node" id="n-store-manager"><label class="n-key" for="n-store-manager"><span class="badge b-null" aria-hidden="true">&oslash;</span><span class="n-name">manager</span></label><label class="n-val v-null" for="n-store-manager">null</label><span class="n-path" aria-hidden="true"><span>$.store.manager</span><span>Null</span></span></div></div>
+                      <details class="n i2" open><summary><div class="n-row"><input type="radio" name="node" id="n-store-address"><label class="n-key" for="n-store-address"><span class="badge b-obj" aria-hidden="true">{}</span><span class="n-name">address</span></label><label class="n-val v-obj" for="n-store-address">{3}</label><span class="n-path" aria-hidden="true"><span>$.store.address</span><span>Object · 3 members</span></span></div></summary>
+                        <div class="n i3"><div class="n-row"><input type="radio" name="node" id="n-store-address-street"><label class="n-key" for="n-store-address-street"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">street</span></label><label class="n-val v-str" for="n-store-address-street">12 Main St</label><span class="n-path" aria-hidden="true"><span>$.store.address.street</span><span>String · 10 chars</span></span></div></div>
+                        <div class="n i3"><div class="n-row"><input type="radio" name="node" id="n-store-address-city"><label class="n-key" for="n-store-address-city"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">city</span></label><label class="n-val v-str" for="n-store-address-city">Springfield</label><span class="n-path" aria-hidden="true"><span>$.store.address.city</span><span>String · 11 chars</span></span></div></div>
+                        <div class="n i3"><div class="n-row"><input type="radio" name="node" id="n-store-address-zip"><label class="n-key" for="n-store-address-zip"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">zip</span></label><label class="n-val v-str" for="n-store-address-zip">01101</label><span class="n-path" aria-hidden="true"><span>$.store.address.zip</span><span>String · 5 chars</span></span></div></div>
+                      </details>
+                      <details class="n i2" open><summary><div class="n-row"><input type="radio" name="node" id="n-store-tags"><label class="n-key" for="n-store-tags"><span class="badge b-arr" aria-hidden="true">[]</span><span class="n-name">tags</span></label><label class="n-val v-arr" for="n-store-tags">[3]</label><span class="n-path" aria-hidden="true"><span>$.store.tags</span><span>Array · 3 items</span></span></div></summary>
+                        <div class="n i3"><div class="n-row"><input type="radio" name="node" id="n-store-tags-0"><label class="n-key idx" for="n-store-tags-0"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">[0]</span></label><label class="n-val v-str" for="n-store-tags-0">books</label><span class="n-path" aria-hidden="true"><span>$.store.tags[0]</span><span>String · 5 chars</span></span></div></div>
+                        <div class="n i3"><div class="n-row"><input type="radio" name="node" id="n-store-tags-1"><label class="n-key idx" for="n-store-tags-1"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">[1]</span></label><label class="n-val v-str" for="n-store-tags-1">coffee</label><span class="n-path" aria-hidden="true"><span>$.store.tags[1]</span><span>String · 6 chars</span></span></div></div>
+                        <div class="n i3"><div class="n-row"><input type="radio" name="node" id="n-store-tags-2"><label class="n-key idx" for="n-store-tags-2"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">[2]</span></label><label class="n-val v-str" for="n-store-tags-2">events</label><span class="n-path" aria-hidden="true"><span>$.store.tags[2]</span><span>String · 6 chars</span></span></div></div>
+                      </details>
+                      <details class="n i2" open><summary><div class="n-row"><input type="radio" name="node" id="n-store-book"><label class="n-key" for="n-store-book"><span class="badge b-arr" aria-hidden="true">[]</span><span class="n-name">book</span></label><label class="n-val v-arr" for="n-store-book">[4]</label><span class="n-path" aria-hidden="true"><span>$.store.book</span><span>Array · 4 items</span></span></div></summary>
+                        <details class="n i3"><summary><div class="n-row"><input type="radio" name="node" id="n-store-book-0"><label class="n-key idx" for="n-store-book-0"><span class="badge b-obj" aria-hidden="true">{}</span><span class="n-name">[0]</span></label><label class="n-val v-obj" for="n-store-book-0">{5}</label><span class="n-path" aria-hidden="true"><span>$.store.book[0]</span><span>Object · 5 members</span></span></div></summary>
+                          <div class="n i4"><div class="n-row"><input type="radio" name="node" id="n-store-book-0-category"><label class="n-key" for="n-store-book-0-category"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">category</span></label><label class="n-val v-str" for="n-store-book-0-category">reference</label><span class="n-path" aria-hidden="true"><span>$.store.book[0].category</span><span>String · 9 chars</span></span></div></div>
+                          <div class="n i4"><div class="n-row"><input type="radio" name="node" id="n-store-book-0-author"><label class="n-key" for="n-store-book-0-author"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">author</span></label><label class="n-val v-str" for="n-store-book-0-author">Nigel Rees</label><span class="n-path" aria-hidden="true"><span>$.store.book[0].author</span><span>String · 10 chars</span></span></div></div>
+                          <div class="n i4"><div class="n-row"><input type="radio" name="node" id="n-store-book-0-title"><label class="n-key" for="n-store-book-0-title"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">title</span></label><label class="n-val v-str" for="n-store-book-0-title">Sayings of the Century</label><span class="n-path" aria-hidden="true"><span>$.store.book[0].title</span><span>String · 22 chars</span></span></div></div>
+                          <div class="n i4"><div class="n-row"><input type="radio" name="node" id="n-store-book-0-price"><label class="n-key" for="n-store-book-0-price"><span class="badge b-num" aria-hidden="true">#</span><span class="n-name">price</span></label><label class="n-val v-num" for="n-store-book-0-price">8.95</label><span class="n-path" aria-hidden="true"><span>$.store.book[0].price</span><span>Number</span></span></div></div>
+                          <div class="n i4"><div class="n-row"><input type="radio" name="node" id="n-store-book-0-isbn"><label class="n-key" for="n-store-book-0-isbn"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">isbn</span></label><label class="n-val v-str" for="n-store-book-0-isbn">0-553-21311-3</label><span class="n-path" aria-hidden="true"><span>$.store.book[0].isbn</span><span>String · 13 chars</span></span></div></div>
+                        </details>
+                        <details class="n i3" open><summary><div class="n-row"><input type="radio" name="node" id="n-store-book-1"><label class="n-key idx" for="n-store-book-1"><span class="badge b-obj" aria-hidden="true">{}</span><span class="n-name">[1]</span></label><label class="n-val v-obj" for="n-store-book-1">{4}</label><span class="n-path" aria-hidden="true"><span>$.store.book[1]</span><span>Object · 4 members</span></span></div></summary>
+                          <div class="n i4"><div class="n-row"><input type="radio" name="node" id="n-store-book-1-category"><label class="n-key" for="n-store-book-1-category"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">category</span></label><label class="n-val v-str" for="n-store-book-1-category">fiction</label><span class="n-path" aria-hidden="true"><span>$.store.book[1].category</span><span>String · 7 chars</span></span></div></div>
+                          <div class="n i4"><div class="n-row"><input type="radio" name="node" id="n-store-book-1-author"><label class="n-key" for="n-store-book-1-author"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">author</span></label><label class="n-val v-str" for="n-store-book-1-author">Evelyn Waugh</label><span class="n-path" aria-hidden="true"><span>$.store.book[1].author</span><span>String · 12 chars</span></span></div></div>
+                          <div class="n i4"><div class="n-row"><input type="radio" name="node" id="n-store-book-1-title"><label class="n-key" for="n-store-book-1-title"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">title</span></label><label class="n-val v-str" for="n-store-book-1-title">Sword of Honour</label><span class="n-path" aria-hidden="true"><span>$.store.book[1].title</span><span>String · 15 chars</span></span></div></div>
+                          <div class="n i4"><div class="n-row"><input type="radio" name="node" id="n-store-book-1-price"><label class="n-key" for="n-store-book-1-price"><span class="badge b-num" aria-hidden="true">#</span><span class="n-name">price</span></label><label class="n-val v-num" for="n-store-book-1-price">12.99</label><span class="n-path" aria-hidden="true"><span>$.store.book[1].price</span><span>Number</span></span></div></div>
+                        </details>
+                        <details class="n i3"><summary><div class="n-row"><input type="radio" name="node" id="n-store-book-2"><label class="n-key idx" for="n-store-book-2"><span class="badge b-obj" aria-hidden="true">{}</span><span class="n-name">[2]</span></label><label class="n-val v-obj" for="n-store-book-2">{5}</label><span class="n-path" aria-hidden="true"><span>$.store.book[2]</span><span>Object · 5 members</span></span></div></summary>
+                          <div class="n i4"><div class="n-row"><input type="radio" name="node" id="n-store-book-2-category"><label class="n-key" for="n-store-book-2-category"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">category</span></label><label class="n-val v-str" for="n-store-book-2-category">fiction</label><span class="n-path" aria-hidden="true"><span>$.store.book[2].category</span><span>String · 7 chars</span></span></div></div>
+                          <div class="n i4"><div class="n-row"><input type="radio" name="node" id="n-store-book-2-author"><label class="n-key" for="n-store-book-2-author"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">author</span></label><label class="n-val v-str" for="n-store-book-2-author">Herman Melville</label><span class="n-path" aria-hidden="true"><span>$.store.book[2].author</span><span>String · 15 chars</span></span></div></div>
+                          <div class="n i4"><div class="n-row"><input type="radio" name="node" id="n-store-book-2-title"><label class="n-key" for="n-store-book-2-title"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">title</span></label><label class="n-val v-str" for="n-store-book-2-title">Moby Dick</label><span class="n-path" aria-hidden="true"><span>$.store.book[2].title</span><span>String · 9 chars</span></span></div></div>
+                          <div class="n i4"><div class="n-row"><input type="radio" name="node" id="n-store-book-2-isbn"><label class="n-key" for="n-store-book-2-isbn"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">isbn</span></label><label class="n-val v-str" for="n-store-book-2-isbn">0-553-21311-3</label><span class="n-path" aria-hidden="true"><span>$.store.book[2].isbn</span><span>String · 13 chars</span></span></div></div>
+                          <div class="n i4"><div class="n-row"><input type="radio" name="node" id="n-store-book-2-price"><label class="n-key" for="n-store-book-2-price"><span class="badge b-num" aria-hidden="true">#</span><span class="n-name">price</span></label><label class="n-val v-num" for="n-store-book-2-price">8.99</label><span class="n-path" aria-hidden="true"><span>$.store.book[2].price</span><span>Number</span></span></div></div>
+                        </details>
+                        <details class="n i3" open><summary><div class="n-row"><input type="radio" name="node" id="n-store-book-3"><label class="n-key idx" for="n-store-book-3"><span class="badge b-obj" aria-hidden="true">{}</span><span class="n-name">[3]</span></label><label class="n-val v-obj" for="n-store-book-3">{5}</label><span class="n-path" aria-hidden="true"><span>$.store.book[3]</span><span>Object · 5 members</span></span></div></summary>
+                          <div class="n i4"><div class="n-row"><input type="radio" name="node" id="n-store-book-3-category"><label class="n-key" for="n-store-book-3-category"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">category</span></label><label class="n-val v-str" for="n-store-book-3-category">fiction</label><span class="n-path" aria-hidden="true"><span>$.store.book[3].category</span><span>String · 7 chars</span></span></div></div>
+                          <div class="n i4"><div class="n-row"><input type="radio" name="node" id="n-store-book-3-author"><label class="n-key" for="n-store-book-3-author"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">author</span></label><label class="n-val v-str" for="n-store-book-3-author">J. R. R. Tolkien</label><span class="n-path" aria-hidden="true"><span>$.store.book[3].author</span><span>String · 16 chars</span></span></div></div>
+                          <div class="n i4"><div class="n-row"><input type="radio" name="node" id="n-store-book-3-title"><label class="n-key" for="n-store-book-3-title"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">title</span></label><label class="n-val v-str" for="n-store-book-3-title">The Lord of the Rings</label><span class="n-path" aria-hidden="true"><span>$.store.book[3].title</span><span>String · 21 chars</span></span></div></div>
+                          <div class="n i4"><div class="n-row"><input type="radio" name="node" id="n-store-book-3-isbn"><label class="n-key" for="n-store-book-3-isbn"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">isbn</span></label><label class="n-val v-str" for="n-store-book-3-isbn">0-395-19395-8</label><span class="n-path" aria-hidden="true"><span>$.store.book[3].isbn</span><span>String · 13 chars</span></span></div></div>
+                          <div class="n i4"><div class="n-row"><input type="radio" name="node" id="n-store-book-3-price"><label class="n-key" for="n-store-book-3-price"><span class="badge b-num" aria-hidden="true">#</span><span class="n-name">price</span></label><label class="n-val v-num" for="n-store-book-3-price">-22.99</label><span class="n-path" aria-hidden="true"><span>$.store.book[3].price</span><span>Number</span></span></div></div>
+                        </details>
+                      </details>
+                      <div class="n i2"><div class="n-row"><input type="radio" name="node" id="n-store-notes"><label class="n-key" for="n-store-notes"><span class="badge b-str" aria-hidden="true">ab</span><span class="n-name">notes</span></label><label class="n-val v-str" for="n-store-notes">Line one&crarr;Line two</label><span class="n-path" aria-hidden="true"><span>$.store.notes</span><span>String · 17 chars</span></span></div></div>
+                    </details>
+                  </details>
+              </div>
+              <pre class="app-text" tabindex="0" aria-label="bookstore.json as text"><span class="ln">{</span>
+<span class="ln">  <span class="t-key">"$schema"</span>: <span class="v-str">"bookstore.schema.json"</span>,</span>
+<span class="ln">  <span class="t-key">"store"</span>: {</span>
+<span class="ln">    <span class="t-key">"name"</span>: <span class="v-str">"Corner Books"</span>,</span>
+<span class="ln">    <span class="t-key">"open"</span>: <span class="v-bool">true</span>,</span>
+<span class="ln">    <span class="t-key">"rating"</span>: <span class="v-num">4.7</span>,</span>
+<span class="ln">    <span class="t-key">"manager"</span>: <span class="v-null">null</span>,</span>
+<span class="ln">    <span class="t-key">"address"</span>: {</span>
+<span class="ln">      <span class="t-key">"street"</span>: <span class="v-str">"12 Main St"</span>,</span>
+<span class="ln">      <span class="t-key">"city"</span>: <span class="v-str">"Springfield"</span>,</span>
+<span class="ln">      <span class="t-key">"zip"</span>: <span class="v-str">"01101"</span></span>
+<span class="ln">    },</span>
+<span class="ln">    <span class="t-key">"tags"</span>: [</span>
+<span class="ln">      <span class="v-str">"books"</span>,</span>
+<span class="ln">      <span class="v-str">"coffee"</span>,</span>
+<span class="ln">      <span class="v-str">"events"</span></span>
+<span class="ln">    ],</span>
+<span class="ln">    <span class="t-key">"book"</span>: [</span>
+<span class="ln">      {</span>
+<span class="ln">        <span class="t-key">"category"</span>: <span class="v-str">"reference"</span>,</span>
+<span class="ln">        <span class="t-key">"author"</span>: <span class="v-str">"Nigel Rees"</span>,</span>
+<span class="ln">        <span class="t-key">"title"</span>: <span class="v-str">"Sayings of the Century"</span>,</span>
+<span class="ln">        <span class="t-key">"price"</span>: <span class="v-num">8.95</span>,</span>
+<span class="ln">        <span class="t-key">"isbn"</span>: <span class="v-str">"0-553-21311-3"</span></span>
+<span class="ln">      },</span>
+<span class="ln">      {</span>
+<span class="ln">        <span class="t-key">"category"</span>: <span class="v-str">"fiction"</span>,</span>
+<span class="ln">        <span class="t-key">"author"</span>: <span class="v-str">"Evelyn Waugh"</span>,</span>
+<span class="ln">        <span class="t-key">"title"</span>: <span class="v-str">"Sword of Honour"</span>,</span>
+<span class="ln">        <span class="t-key">"price"</span>: <span class="v-num">12.99</span></span>
+<span class="ln">      },</span>
+<span class="ln">      {</span>
+<span class="ln">        <span class="t-key">"category"</span>: <span class="v-str">"fiction"</span>,</span>
+<span class="ln">        <span class="t-key">"author"</span>: <span class="v-str">"Herman Melville"</span>,</span>
+<span class="ln">        <span class="t-key">"title"</span>: <span class="v-str">"Moby Dick"</span>,</span>
+<span class="ln">        <span class="t-key">"isbn"</span>: <span class="v-str">"0-553-21311-3"</span>,</span>
+<span class="ln">        <span class="t-key">"price"</span>: <span class="v-num">8.99</span></span>
+<span class="ln">      },</span>
+<span class="ln">      {</span>
+<span class="ln">        <span class="t-key">"category"</span>: <span class="v-str">"fiction"</span>,</span>
+<span class="ln">        <span class="t-key">"author"</span>: <span class="v-str">"J. R. R. Tolkien"</span>,</span>
+<span class="ln">        <span class="t-key">"title"</span>: <span class="v-str">"The Lord of the Rings"</span>,</span>
+<span class="ln">        <span class="t-key">"isbn"</span>: <span class="v-str">"0-395-19395-8"</span>,</span>
+<span class="ln">        <span class="t-key">"price"</span>: <span class="v-num">-22.99</span></span>
+<span class="ln">      }</span>
+<span class="ln">    ],</span>
+<span class="ln">    <span class="t-key">"notes"</span>: <span class="v-str">"Line one\nLine two"</span></span>
+<span class="ln">  }</span>
+<span class="ln">}</span></pre>
+            </div>
+            <div class="app-errors">
+              <p class="app-errhead"><strong>Error List</strong><span>2 errors &middot; 0 warnings &middot; 0 messages</span><span class="wide">Schema: bookstore.schema.json</span></p>
+              <label class="app-err" for="n-store-book-1"><span class="err-x" aria-hidden="true"></span><span>Missing required property "isbn".</span><span class="err-at">$.store.book[1]</span></label>
+              <label class="app-err" for="n-store-book-3-price"><span class="err-x" aria-hidden="true"></span><span>Value must be greater than 0.</span><span class="err-at">$.store.book[3].price</span></label>
+            </div>
+            <div class="app-status" aria-hidden="true"><span class="wide">Opened bookstore.json: 40 nodes, 824 bytes</span><span class="app-fmt wide">UTF-8 &middot; LF &middot; Spaces: 2</span></div>
+          </div>
+        <svg class="brace r" viewBox="0 0 100 600" aria-hidden="true" preserveAspectRatio="none"><path d="M96 14H78Q50 14 50 60V240Q50 300 8 300Q50 300 50 360V540Q50 586 78 586H96" fill="none" stroke="currentColor" stroke-width="26" vector-effect="non-scaling-stroke"/></svg>
+      </div>
+      <p class="hint">Try it: select a row, open and close nodes, switch to Text View, or click an error.</p>
+    </section>
+
+    <section class="big">
+      <h2>Big files open fast and stay smooth</h2>
+      <p class="huge">141 MB <span>in 4.1 seconds</span></p>
+      <div class="big-foot">
+        <p><strong>8.1 million</strong> values in that file</p>
+        <p><strong>1.0 GB</strong> of memory used</p>
+        <p>Only the rows on screen are drawn, however big the file is. Measured on the development machine; <a href="https://github.com/ismailian/JsonNotepad/blob/main/docs/performance.md">see how</a>.</p>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <h2>Everything you do to JSON, minus the comma hunting</h2>
+      <div class="tiles">
+      <article class="tile wide">
+        <h3>Edit in place</h3>
+        <p>Press Enter to edit a value and F2 to rename. Insert any type before, after or inside a node. Numbers and booleans are checked as you type.</p>
+        <div class="sample" aria-hidden="true"><span class="s-row"><span class="badge b-str" aria-hidden="true">ab</span><span class="s-key">name</span><span class="v-str">Corner Books</span></span><span class="s-row"><span class="badge b-num" aria-hidden="true">#</span><span class="s-key">rating</span><span class="v-num"><span class="s-edit">4.8</span></span></span><span class="s-row"><span class="badge b-bool" aria-hidden="true">b</span><span class="s-key">open</span><span class="v-bool">true</span></span></div>
+      </article>
+      <article class="tile">
+        <h3>Move and convert nodes</h3>
+        <p>Drag nodes, or nudge them with Ctrl+Shift+arrows. Change a node's type and keep its content.</p>
+        <div class="sample" aria-hidden="true"><span class="s-row"><span class="badge b-str" aria-hidden="true">ab</span><span class="s-key">tags</span><span class="v-str">["books","coffee"]</span></span><span class="s-note">Change To &rarr; Array</span><span class="s-row"><span class="badge b-arr" aria-hidden="true">[]</span><span class="s-key">tags</span><span class="v-arr">[2]</span></span><span class="s-row s-in"><span class="badge b-str" aria-hidden="true">ab</span><span class="s-key">[0]</span><span class="v-str">books</span></span><span class="s-row s-in"><span class="badge b-str" aria-hidden="true">ab</span><span class="s-key">[1]</span><span class="v-str">coffee</span></span></div>
+      </article>
+      <article class="tile">
+        <h3>Validate while you edit</h3>
+        <p>Checks the file against a JSON Schema in the background and warns about duplicate keys. F4 takes you to the next error.</p>
+        <div class="sample" aria-hidden="true"><span class="s-err"><span class="err-x"></span>Missing required property "isbn".</span><span class="s-err"><span class="err-x"></span>Value must be greater than 0.</span></div>
+      </article>
+      <article class="tile wide">
+        <h3>Find and replace</h3>
+        <p>Search names, values or both, with match case, whole word and regular expressions. Type the start of a name to jump to it, or go straight to a JSONPath.</p>
+        <div class="sample" aria-hidden="true"><span class="s-field">Go to Path<b>$.store.book[2]</b></span><span class="s-field">Find what<b>^97[89]-</b></span><span class="s-check">Use regular expressions</span></div>
+      </article>
+      <article class="tile wide">
+        <h3>Save without surprises</h3>
+        <p>Keeps the encoding, indentation and line endings the file came with, or saves it indented or minified. A crash never leaves a half-written file.</p>
+        <div class="sample" aria-hidden="true"><span class="s-bar"><b>UTF-8</b><b>LF</b><b>Spaces: 2</b></span><span class="s-check">Preserve Original</span><span class="s-opt">Indented</span><span class="s-opt">Compact (minified)</span></div>
+      </article>
+      <article class="tile">
+        <h3>Undo everything</h3>
+        <p>Every change can be undone. Replace All undoes as a single step.</p>
+        <div class="sample" aria-hidden="true"><span class="s-menu"><span>Undo Replace All</span><kbd>Ctrl+Z</kbd></span><span class="s-menu"><span>Redo</span><kbd>Ctrl+Y</kbd></span></div>
+      </article>
+      </div>
+    </section>
+
+    <section class="shots">
+      <h2>Light and dark</h2>
+      <a href="/assets/screenshot-light.png"><img src="/assets/screenshot-light.png" width="1359" height="941" loading="lazy" alt="JsonNotepad in the light theme, with a bookstore file open as a tree and two schema errors listed below it."></a>
+      <a href="/assets/screenshot-dark.png"><img src="/assets/screenshot-dark.png" width="1359" height="941" loading="lazy" alt="The same file in JsonNotepad's dark theme."></a>
+    </section>
+
+    <section class="shortcuts" id="shortcuts">
+      <h2>Keep your hands on the keyboard</h2>
+      <dl><div><dt>Edit the value</dt><dd><kbd>Enter</kbd></dd></div><div><dt>Rename</dt><dd><kbd>F2</kbd></dd></div><div><dt>Insert a sibling</dt><dd><kbd>Ctrl</kbd>+<kbd>Enter</kbd></dd></div><div><dt>Insert a child</dt><dd><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd></dd></div><div><dt>Move the node</dt><dd><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+arrows</dd></div><div><dt>Expand, collapse</dt><dd><kbd>&rarr;</kbd> <kbd>&larr;</kbd></dd></div><div><dt>Name or value column</dt><dd><kbd>Tab</kbd></dd></div><div><dt>Edit as JSON</dt><dd><kbd>Ctrl</kbd>+<kbd>E</kbd></dd></div><div><dt>Find, find next</dt><dd><kbd>Ctrl</kbd>+<kbd>F</kbd> <kbd>F3</kbd></dd></div><div><dt>Replace</dt><dd><kbd>Ctrl</kbd>+<kbd>H</kbd></dd></div><div><dt>Go to a JSONPath</dt><dd><kbd>Ctrl</kbd>+<kbd>G</kbd></dd></div><div><dt>Copy the path</dt><dd><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd></dd></div><div><dt>Validate, next error</dt><dd><kbd>F5</kbd> <kbd>F4</kbd></dd></div><div><dt>All shortcuts</dt><dd><kbd>F1</kbd></dd></div></dl>
+    </section>
+
+    <section class="download" id="download">
+      <h2>Download JsonNotepad 1.0.0</h2>
+      <ul>
+        <li><h3>Installer</h3><p class="size">2.3 MB</p><p>Needs the free <a href="https://dotnet.microsoft.com/download/dotnet/9.0">.NET 9 Desktop Runtime</a>. Setup tells you if it's missing.</p><a class="btn" href="/downloads/JsonNotepad-setup.exe" download><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M2.5 13.5h11"/></svg>Installer</a></li>
+        <li><h3>Standalone installer</h3><p class="size">34 MB</p><p>.NET is included, so there is nothing else to install. Comes from GitHub.</p><a class="btn" href="https://github.com/ismailian/JsonNotepad/releases/latest/download/JsonNotepad-setup-standalone.exe"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M2.5 13.5h11"/></svg>Standalone</a></li>
+        <li><h3>Portable zip</h3><p class="size">0.4 MB</p><p>No installer. Unzip anywhere and run <code>JsonNotepad.exe</code>. Needs .NET 9.</p><a class="btn" href="/downloads/JsonNotepad-portable.zip" download><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M2.5 13.5h11"/></svg>Portable</a></li>
+      </ul>
+      <div class="notes">
+        <div><h3>Installing</h3><p>Windows may ask you to confirm because the installer is new; choose <em>More info</em>, then <em>Run anyway</em>. Then open JsonNotepad from the Start menu, or right-click a <code>.json</code> file and choose <em>Open with JsonNotepad</em>.</p></div>
+        <div><h3>What you need</h3><p>Windows 10 version 1809 or later, or Windows 11, 64-bit (x64). It also runs on Arm PCs through emulation. Very large files need roughly seven times their size in memory.</p></div>
+      </div>
+      <details><summary>SHA-256 checksums</summary>
+        <p>Compare them with <code>Get-FileHash</code> in PowerShell. They are also in <a href="/downloads/SHA256SUMS.txt">SHA256SUMS.txt</a> and on each <a href="https://github.com/ismailian/JsonNotepad/releases">GitHub release</a>.</p>
+        <pre class="checksums">4efb608e68282893f7cbc91f9c8f493a24e9fd8d68a1e43f8df22f8b000ce6f5  JsonNotepad-setup.exe
+d5c3cc3976c9c774e6c89f05f83a2407b0996e544aefae84cd49e9f0856c8524  JsonNotepad-setup-standalone.exe
+b15a0a70d8c9b15c50496734c23378cdf96ed24e485ae454833a54fb20f0dc46  JsonNotepad-portable.zip</pre>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p class="foot-name">JsonNotepad</p>
+    <p>Version 1.0.0. Free and open source under the MIT License. It works offline and sends nothing anywhere.</p>
+    <nav aria-label="Footer"><a href="https://github.com/ismailian/JsonNotepad">Source code</a><a href="https://github.com/ismailian/JsonNotepad/issues">Report a problem</a><a href="https://github.com/ismailian/JsonNotepad/releases">All releases</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
+    <p class="copy">&copy; 2026 JsonNotepad Contributors</p>
+  </footer>
+</body>
+</html>
